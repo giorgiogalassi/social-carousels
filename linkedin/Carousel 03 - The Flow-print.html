@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Squad — 03 The Flow</title>
+    <link rel="stylesheet" href="../base/carousel-base.css" />
+    <script src="../deck-stage.js"></script>
+    <style>
+      .gate-badge {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 4px;
+        font-family: var(--mono);
+        font-size: 17px;
+        font-weight: 500;
+        background: rgba(224, 80, 96, 0.1);
+        color: var(--red);
+        border: 1px solid rgba(224, 80, 96, 0.22);
+        flex-shrink: 0;
+      }
+
+      .step-row {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 15px 0;
+        border-top: 1px solid var(--border);
+      }
+      .step-row:last-child { border-bottom: 1px solid var(--border); }
+      .step-num  { font-family: var(--mono); font-size: 19px; color: var(--muted2); width: 28px; flex-shrink: 0; }
+      .step-cmd  { font-family: var(--mono); font-size: 21px; width: 82px; flex-shrink: 0; }
+      .step-desc { font-size: 20px; color: var(--muted); flex: 1; }
+    </style>
+  </head>
+  <body>
+    <deck-stage width="1080" height="1080">
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  01 / 08  COVER                  ║
+           ╚═══════════════════════════════════╝ -->
+      <section class="cm" data-label="Cover">
+        <span class="cm-tr"></span><span class="cm-bl"></span>
+        <div class="grid-bg"></div>
+        <div class="slide-inner slide-inner--sb">
+          <div class="slide-num">01 / 08</div>
+
+          <div>
+            <div class="cmd-line">$ cat .squad/flow.md</div>
+            <div
+              style="
+                font-size: 120px;
+                font-weight: 900;
+                line-height: 0.88;
+                letter-spacing: -6px;
+                color: var(--text);
+              "
+            >
+              The<br />Flow.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <hr class="rule" />
+            <div style="font-size: 32px; color: var(--muted); font-weight: 400">
+              Every agent. Every handoff. One pipeline.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  02 / 08  PIPELINE MAP           ║
+           ╚═══════════════════════════════════╝ -->
+      <section data-label="Pipeline Map">
+        <div class="grid-bg"></div>
+        <div class="slide-inner" style="padding: 64px 72px">
+          <div class="slide-header" style="margin-bottom: 36px">
+            <div class="slide-num">02 / 08</div>
+            <div class="tag">the pipeline</div>
+          </div>
+
+          <div
+            style="
+              font-size: 52px;
+              font-weight: 800;
+              letter-spacing: -2px;
+              line-height: 1;
+              margin-bottom: 36px;
+            "
+          >
+            10 steps, one direction.
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 0 56px;
+              flex: 1;
+            "
+          >
+            <!-- Left column: 00–04 -->
+            <div style="display: flex; flex-direction: column">
+              <div class="step-row">
+                <span class="step-num">00</span>
+                <span class="step-cmd" style="color: var(--blue)">/seed</span>
+                <span class="step-desc">Initialize context</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">01</span>
+                <span class="step-cmd" style="color: var(--blue)">/forge</span>
+                <span class="step-desc">Idea → YAML</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">02</span>
+                <span class="step-cmd" style="color: var(--amber)">Sentry</span>
+                <span class="step-desc">Route by complexity</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">03</span>
+                <span class="step-cmd" style="color: var(--blue)">/archy</span>
+                <span class="step-desc">PRD (HIGH only)</span>
+                <span class="gate-badge">gate</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">04</span>
+                <span class="step-cmd" style="color: var(--blue)">/chisel</span>
+                <span class="step-desc">Issues in Linear</span>
+                <span class="gate-badge">gate</span>
+              </div>
+            </div>
+
+            <!-- Right column: 05–09 -->
+            <div style="display: flex; flex-direction: column">
+              <div class="step-row">
+                <span class="step-num">05</span>
+                <span class="step-cmd" style="color: var(--amber)">/ralph</span>
+                <span class="step-desc">Loop Cody per issue</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">06</span>
+                <span class="step-cmd" style="color: var(--green)">Cody</span>
+                <span class="step-desc">Branch, implement, PR</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">07</span>
+                <span class="step-cmd" style="color: var(--amber)">Sentry</span>
+                <span class="step-desc">Reven + Qugh parallel</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">08</span>
+                <span class="step-cmd" style="color: var(--amber)">Sentry</span>
+                <span class="step-desc">Reconcile → merge</span>
+              </div>
+              <div class="step-row">
+                <span class="step-num">09</span>
+                <span class="step-cmd" style="color: var(--blue)">/oak</span>
+                <span class="step-desc">End-of-day docs</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: flex;
+              gap: 16px;
+              margin-top: 28px;
+              align-items: center;
+            "
+          >
+            <div style="flex: 1; height: 1px; background: var(--border)"></div>
+            <div
+              style="
+                font-size: 20px;
+                color: var(--amber);
+                font-family: var(--mono);
+              "
+            >
+              gates = nothing moves without you
+            </div>
+            <div style="flex: 1; height: 1px; background: var(--border)"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  03 / 08  STEPS 00–01            ║
+           ╚═══════════════════════════════════╝ -->
+      <section data-label="Init + Plan">
+        <div
+          style="
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+            background: var(--blue);
+          "
+        ></div>
+        <div class="slide-inner slide-inner--l">
+          <div class="slide-header" style="margin-bottom: 48px">
+            <div class="slide-num">03 / 08</div>
+            <div class="tag">steps 00–01</div>
+          </div>
+
+          <div
+            style="
+              font-size: 72px;
+              font-weight: 800;
+              letter-spacing: -3px;
+              line-height: 1;
+              margin-bottom: 48px;
+            "
+          >
+            Start before<br />you code.
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 16px; flex: 1">
+            <!-- /seed -->
+            <div
+              style="
+                display: flex;
+                gap: 32px;
+                padding: 32px 36px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                flex: 1;
+                align-items: center;
+              "
+            >
+              <div style="flex-shrink: 0">
+                <div
+                  style="
+                    font-family: var(--mono);
+                    font-size: 19px;
+                    color: var(--muted2);
+                    margin-bottom: 8px;
+                  "
+                >
+                  STEP 00
+                </div>
+                <div
+                  style="
+                    font-size: 40px;
+                    font-weight: 800;
+                    color: var(--text);
+                    letter-spacing: -1px;
+                    font-family: var(--mono);
+                  "
+                >
+                  /seed
+                </div>
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  align-self: stretch;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted); line-height: 1.5">
+                Initializes
+                <span style="color: var(--blue); font-family: var(--mono)"
+                  >.squad/</span
+                >
+                directories. Writes
+                <span style="color: var(--blue); font-family: var(--mono)"
+                  >architecture.md</span
+                >
+                and scout cache. Run once per project.
+              </div>
+            </div>
+
+            <!-- /forge -->
+            <div
+              style="
+                display: flex;
+                gap: 32px;
+                padding: 32px 36px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                flex: 1;
+                align-items: center;
+              "
+            >
+              <div style="flex-shrink: 0">
+                <div
+                  style="
+                    font-family: var(--mono);
+                    font-size: 19px;
+                    color: var(--muted2);
+                    margin-bottom: 8px;
+                  "
+                >
+                  STEP 01
+                </div>
+                <div
+                  style="
+                    font-size: 40px;
+                    font-weight: 800;
+                    color: var(--text);
+                    letter-spacing: -1px;
+                    font-family: var(--mono);
+                  "
+                >
+                  /forge
+                </div>
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  align-self: stretch;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted); line-height: 1.5">
+                Interactive session. Fills required slots: scope, criteria,
+                constraints, edge cases. Outputs structured YAML with a
+                complexity field you confirm.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  04 / 08  STEP 02 — ROUTING      ║
+           ╚═══════════════════════════════════╝ -->
+      <section class="cm" data-label="Routing">
+        <span class="cm-tr"></span><span class="cm-bl"></span>
+        <div
+          style="
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 6px;
+            background: var(--amber);
+          "
+        ></div>
+        <div class="slide-inner slide-inner--l">
+          <div class="slide-header" style="margin-bottom: 40px">
+            <div class="slide-num">04 / 08</div>
+            <div class="tag">step 02</div>
+          </div>
+
+          <div style="margin-bottom: 48px">
+            <div
+              style="
+                font-size: 22px;
+                font-family: var(--mono);
+                color: var(--amber);
+                letter-spacing: 0.08em;
+                margin-bottom: 28px;
+              "
+            >
+              COMPLEXITY ROUTING
+            </div>
+            <div
+              style="
+                font-size: 76px;
+                font-weight: 900;
+                line-height: 0.95;
+                letter-spacing: -3px;
+              "
+            >
+              Sentry reads<br />the YAML.<br />You get the<br />right path.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <!-- LOW -->
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 24px;
+                padding: 20px 28px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-family: var(--mono);
+                  font-size: 20px;
+                  color: var(--green);
+                  width: 56px;
+                  flex-shrink: 0;
+                "
+              >
+                LOW
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 28px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 22px; color: var(--muted)">
+                Forge YAML →
+                <span style="color: var(--text)">/chisel</span>
+                directly — one issue, minimal overhead
+              </div>
+            </div>
+
+            <!-- MED -->
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 24px;
+                padding: 20px 28px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-family: var(--mono);
+                  font-size: 20px;
+                  color: var(--amber);
+                  width: 56px;
+                  flex-shrink: 0;
+                "
+              >
+                MED
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 28px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 22px; color: var(--muted)">
+                Forge YAML →
+                <span style="color: var(--text)">/chisel</span>
+                — multiple issues, same stable contract
+              </div>
+            </div>
+
+            <!-- HIGH -->
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 24px;
+                padding: 20px 28px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-family: var(--mono);
+                  font-size: 20px;
+                  color: var(--red);
+                  width: 56px;
+                  flex-shrink: 0;
+                "
+              >
+                HIGH
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 28px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 22px; color: var(--muted)">
+                Forge YAML →
+                <span style="color: var(--text)">/archy</span>
+                → PRD review →
+                <span style="color: var(--text)">/chisel</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 28px;
+              font-family: var(--mono);
+              font-size: 19px;
+              color: var(--muted2);
+            "
+          >
+            complexity field set by Forge, confirmed by you
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  05 / 08  STEPS 03–04 — GATES    ║
+           ╚═══════════════════════════════════╝ -->
+      <section data-label="Gates">
+        <div
+          style="
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--red), transparent);
+          "
+        ></div>
+        <div class="slide-inner">
+          <div class="slide-header" style="margin-bottom: 52px">
+            <div class="slide-num">05 / 08</div>
+            <div class="tag">steps 03–04</div>
+          </div>
+
+          <div
+            style="
+              font-size: 72px;
+              font-weight: 800;
+              letter-spacing: -3px;
+              line-height: 1;
+              margin-bottom: 52px;
+            "
+          >
+            Two gates.<br />Nothing moves<br />without you.
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 16px; flex: 1">
+            <!-- Gate 1 -->
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 32px;
+                padding: 32px 36px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-left: 3px solid var(--red);
+                border-radius: 8px;
+                flex: 1;
+              "
+            >
+              <div style="flex-shrink: 0">
+                <span class="gate-badge" style="font-size: 20px; padding: 5px 14px; margin-bottom: 10px; display: block">GATE 1</span>
+                <div
+                  style="
+                    font-family: var(--mono);
+                    font-size: 18px;
+                    color: var(--muted2);
+                  "
+                >
+                  STEP 03 · /archy
+                </div>
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  align-self: stretch;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted); line-height: 1.5">
+                HIGH complexity only. Writes
+                <span style="color: var(--blue); font-family: var(--mono)"
+                  >.squad/prd/current.md</span
+                >. You review the full PRD before invoking
+                <span style="color: var(--text)">/chisel</span>.
+              </div>
+            </div>
+
+            <!-- Gate 2 -->
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 32px;
+                padding: 32px 36px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-left: 3px solid var(--red);
+                border-radius: 8px;
+                flex: 1;
+              "
+            >
+              <div style="flex-shrink: 0">
+                <span class="gate-badge" style="font-size: 20px; padding: 5px 14px; margin-bottom: 10px; display: block">GATE 2</span>
+                <div
+                  style="
+                    font-family: var(--mono);
+                    font-size: 18px;
+                    color: var(--muted2);
+                  "
+                >
+                  STEP 04 · /chisel
+                </div>
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  align-self: stretch;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted); line-height: 1.5">
+                Converts YAML or PRD to Linear issues. You review all issues
+                before invoking
+                <span style="color: var(--text)">/ralph</span>.
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: flex;
+              gap: 16px;
+              margin-top: 24px;
+              align-items: center;
+            "
+          >
+            <div style="flex: 1; height: 1px; background: var(--border)"></div>
+            <div
+              style="
+                font-size: 20px;
+                color: var(--red);
+                font-family: var(--mono);
+              "
+            >
+              errors caught here cannot reach Cody
+            </div>
+            <div style="flex: 1; height: 1px; background: var(--border)"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  06 / 08  STEPS 05–06 — THE LOOP ║
+           ╚═══════════════════════════════════╝ -->
+      <section data-label="The Loop">
+        <div
+          style="
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+            background: var(--green);
+          "
+        ></div>
+        <div class="slide-inner slide-inner--l">
+          <div class="slide-header" style="margin-bottom: 48px">
+            <div class="slide-num">06 / 08</div>
+            <div class="tag">steps 05–06</div>
+          </div>
+
+          <div
+            style="
+              font-size: 72px;
+              font-weight: 800;
+              letter-spacing: -3px;
+              line-height: 1;
+              margin-bottom: 48px;
+            "
+          >
+            Ralph loops.<br />Cody ships.
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 16px; flex: 1">
+            <!-- Ralph -->
+            <div
+              style="
+                display: flex;
+                gap: 32px;
+                padding: 32px 36px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                flex: 1;
+                align-items: center;
+              "
+            >
+              <div style="flex-shrink: 0">
+                <div
+                  style="
+                    font-family: var(--mono);
+                    font-size: 19px;
+                    color: var(--muted2);
+                    margin-bottom: 8px;
+                  "
+                >
+                  STEP 05
+                </div>
+                <div
+                  style="
+                    font-size: 40px;
+                    font-weight: 800;
+                    color: var(--amber);
+                    letter-spacing: -1px;
+                    font-family: var(--mono);
+                  "
+                >
+                  /ralph
+                </div>
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  align-self: stretch;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted); line-height: 1.5">
+                Invokes Cody per issue in dependency order. Max 3 retries.
+                Escalates on persistent failure — never loops forever.
+              </div>
+            </div>
+
+            <!-- Cody -->
+            <div
+              style="
+                display: flex;
+                gap: 32px;
+                padding: 32px 36px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                flex: 1;
+                align-items: center;
+              "
+            >
+              <div style="flex-shrink: 0">
+                <div
+                  style="
+                    font-family: var(--mono);
+                    font-size: 19px;
+                    color: var(--muted2);
+                    margin-bottom: 8px;
+                  "
+                >
+                  STEP 06
+                </div>
+                <div
+                  style="
+                    font-size: 40px;
+                    font-weight: 800;
+                    color: var(--green);
+                    letter-spacing: -1px;
+                  "
+                >
+                  Cody
+                </div>
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  align-self: stretch;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted); line-height: 1.5">
+                Assigns the issue. Creates branch. Implements in TDD mode.
+                Opens PR. Invoked by Ralph or directly.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  07 / 08  STEPS 07–08 — REVIEW   ║
+           ╚═══════════════════════════════════╝ -->
+      <section data-label="Review">
+        <div class="grid-bg"></div>
+        <div class="slide-inner">
+          <div class="slide-header" style="margin-bottom: 48px">
+            <div class="slide-num">07 / 08</div>
+            <div class="tag">steps 07–08</div>
+          </div>
+
+          <div
+            style="
+              font-size: 68px;
+              font-weight: 800;
+              letter-spacing: -3px;
+              line-height: 1;
+              margin-bottom: 40px;
+            "
+          >
+            Review in parallel.<br />Reconcile once.
+          </div>
+
+          <!-- Parallel agents -->
+          <div
+            style="
+              padding: 32px 36px;
+              background: var(--surf);
+              border: 1px solid var(--border);
+              border-radius: 10px;
+              margin-bottom: 16px;
+            "
+          >
+            <div
+              style="
+                font-family: var(--mono);
+                font-size: 18px;
+                color: var(--muted2);
+                margin-bottom: 20px;
+              "
+            >
+              STEP 07 · Sentry spawns Agent Teams
+            </div>
+            <div style="display: flex; gap: 16px; align-items: stretch">
+              <div
+                style="
+                  flex: 1;
+                  padding: 20px 24px;
+                  background: var(--bg);
+                  border: 1px solid var(--border);
+                  border-top: 2px solid var(--green);
+                  border-radius: 8px;
+                "
+              >
+                <div
+                  style="
+                    font-size: 26px;
+                    font-weight: 700;
+                    color: var(--green);
+                    margin-bottom: 10px;
+                  "
+                >
+                  Reven
+                </div>
+                <div style="font-size: 20px; color: var(--muted); line-height: 1.4">
+                  Code review. Verdict: APPROVED or changes requested.
+                </div>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  font-family: var(--mono);
+                  font-size: 18px;
+                  color: var(--muted2);
+                  flex-shrink: 0;
+                  padding: 0 4px;
+                "
+              >
+                ∥
+              </div>
+              <div
+                style="
+                  flex: 1;
+                  padding: 20px 24px;
+                  background: var(--bg);
+                  border: 1px solid var(--border);
+                  border-top: 2px solid var(--blue);
+                  border-radius: 8px;
+                "
+              >
+                <div
+                  style="
+                    font-size: 26px;
+                    font-weight: 700;
+                    color: var(--blue);
+                    margin-bottom: 10px;
+                  "
+                >
+                  Qugh
+                </div>
+                <div style="font-size: 20px; color: var(--muted); line-height: 1.4">
+                  QA behavioral testing. Catches what Reven misses.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reconcile -->
+          <div
+            style="
+              padding: 28px 36px;
+              background: var(--surf);
+              border: 1px solid var(--border);
+              border-radius: 10px;
+              flex: 1;
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+            "
+          >
+            <div
+              style="
+                font-family: var(--mono);
+                font-size: 18px;
+                color: var(--muted2);
+                margin-bottom: 20px;
+              "
+            >
+              STEP 08 · Sentry reconciles
+            </div>
+            <div style="display: flex; gap: 0">
+              <div
+                style="
+                  flex: 1;
+                  display: flex;
+                  align-items: center;
+                  gap: 16px;
+                  padding-right: 32px;
+                "
+              >
+                <div
+                  style="
+                    width: 8px;
+                    height: 8px;
+                    border-radius: 50%;
+                    background: var(--green);
+                    flex-shrink: 0;
+                  "
+                ></div>
+                <div style="font-size: 22px; color: var(--muted)">
+                  Both APPROVED →
+                  <span style="color: var(--green); font-weight: 700">merge</span>
+                </div>
+              </div>
+              <div
+                style="width: 1px; background: var(--border); flex-shrink: 0"
+              ></div>
+              <div
+                style="
+                  flex: 1;
+                  display: flex;
+                  align-items: center;
+                  gap: 16px;
+                  padding-left: 32px;
+                "
+              >
+                <div
+                  style="
+                    width: 8px;
+                    height: 8px;
+                    border-radius: 50%;
+                    background: var(--red);
+                    flex-shrink: 0;
+                  "
+                ></div>
+                <div style="font-size: 22px; color: var(--muted)">
+                  Either BLOCKED →
+                  <span style="color: var(--amber); font-weight: 700"
+                    >resume Cody loop</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+           ║  08 / 08  STEP 09 + CTA          ║
+           ╚═══════════════════════════════════╝ -->
+      <section class="cm" data-label="CTA">
+        <span class="cm-tr"></span><span class="cm-bl"></span>
+        <div class="accent-r"></div>
+        <div class="grid-bg"></div>
+        <div class="slide-inner slide-inner--sb slide-inner--r">
+          <div class="slide-num">08 / 08</div>
+
+          <!-- /oak card -->
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              gap: 28px;
+              padding: 28px 36px;
+              background: var(--surf);
+              border: 1px solid var(--border);
+              border-radius: 10px;
+            "
+          >
+            <div style="flex-shrink: 0">
+              <div
+                style="
+                  font-family: var(--mono);
+                  font-size: 18px;
+                  color: var(--muted2);
+                  margin-bottom: 6px;
+                "
+              >
+                STEP 09
+              </div>
+              <div
+                style="
+                  font-size: 36px;
+                  font-weight: 800;
+                  color: var(--text);
+                  letter-spacing: -1px;
+                  font-family: var(--mono);
+                "
+              >
+                /oak
+              </div>
+            </div>
+            <div
+              style="
+                width: 1px;
+                height: 48px;
+                background: var(--border);
+                flex-shrink: 0;
+              "
+            ></div>
+            <div style="font-size: 23px; color: var(--muted); line-height: 1.5">
+              End-of-day documentation. Reads the full git log, updates all docs
+              in one coherent pass. Never per-merge noise.
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <div>
+            <div
+              style="
+                font-size: 22px;
+                font-family: var(--mono);
+                color: var(--blue);
+                letter-spacing: 0.1em;
+                margin-bottom: 28px;
+              "
+            >
+              $ next --carousel
+            </div>
+            <div
+              style="
+                font-size: 88px;
+                font-weight: 900;
+                letter-spacing: -4px;
+                line-height: 0.95;
+                margin-bottom: 32px;
+              "
+            >
+              Start with<br />the MVP.
+            </div>
+            <div
+              style="
+                font-size: 28px;
+                color: var(--muted);
+                line-height: 1.45;
+                max-width: 680px;
+              "
+            >
+              Next: the 7-agent starting point — and when to add the rest.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <hr class="rule" />
+            <div style="display: flex; gap: 20px; align-items: center">
+              <div
+                style="
+                  padding: 14px 24px;
+                  border: 1px solid var(--amber);
+                  border-radius: 6px;
+                  font-size: 22px;
+                  color: var(--amber);
+                  font-family: var(--mono);
+                  white-space: nowrap;
+                "
+              >
+                Agent Squad
+              </div>
+              <div style="font-size: 22px; color: var(--muted)">·</div>
+              <div style="font-size: 22px; color: var(--muted)">Giorgio Galassi</div>
+              <div style="font-size: 22px; color: var(--muted)">·</div>
+              <div style="font-size: 22px; color: var(--muted)">2026</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </deck-stage>
+    <script>
+      document.fonts.ready.then(() => {
+        setTimeout(() => window.print(), 500);
+      });
+    </script>
+  </body>
+</html>

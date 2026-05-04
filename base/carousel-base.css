@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Geist:wght@300;400;500;600;700;800;900&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #000;
+}
+
+:root {
+  --bg: #0d0f12;
+  --surf: #141720;
+  --surf2: #1a1f2e;
+  --border: #1e2330;
+  --text: #e8eaf0;
+  --muted: #5c6280;
+  --muted2: #3a3f58;
+  --amber: #d4993a;
+  --blue: #4f9cf9;
+  --green: #4fbe6a;
+  --red: #e05060;
+  --purple: #a070f0;
+  --mono: "JetBrains Mono", monospace;
+  --sans: "Geist", sans-serif;
+}
+
+deck-stage section {
+  background: var(--bg);
+  font-family: var(--sans);
+  color: var(--text);
+  position: relative;
+  overflow: hidden;
+}
+
+.grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 80px 80px;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.slide-num {
+  font-family: var(--mono);
+  font-size: 24px;
+  color: var(--blue);
+  letter-spacing: 0.1em;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 24px;
+  color: var(--muted);
+}
+
+.rule {
+  width: 56px;
+  height: 2px;
+  background: var(--amber);
+  border: none;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+/* corner marks — use .cm on the section, .cm-tr/.cm-bl for the extra two corners */
+.cm::before,
+.cm::after {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-color: var(--amber);
+  border-style: solid;
+  opacity: 0.45;
+}
+.cm::before {
+  top: 40px;
+  left: 40px;
+  border-width: 2px 0 0 2px;
+}
+.cm::after {
+  bottom: 40px;
+  right: 40px;
+  border-width: 0 2px 2px 0;
+}
+.cm-tr,
+.cm-bl {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-color: var(--amber);
+  border-style: solid;
+  opacity: 0.45;
+}
+.cm-tr {
+  top: 40px;
+  right: 40px;
+  border-width: 2px 2px 0 0;
+}
+.cm-bl {
+  bottom: 40px;
+  left: 40px;
+  border-width: 0 0 2px 2px;
+}
+
+/* ── layout utilities ─────────────────────────────────── */
+
+.slide-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 80px 88px;
+}
+.slide-inner--sb { justify-content: space-between; }
+.slide-inner--l  { padding: 80px 88px 80px 108px; }
+.slide-inner--r  { padding: 80px 108px 80px 88px; }
+
+.slide-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px
+}
+
+.cmd-line {
+  font-size: 26px;
+  font-family: var(--mono);
+  color: var(--blue);
+  letter-spacing: 0.12em;
+  margin-bottom: 40px;
+}
+
+.accent-r {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: var(--amber);
+}

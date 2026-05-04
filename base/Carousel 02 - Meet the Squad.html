@@ -1,0 +1,1245 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Squad — 02 Meet the Squad</title>
+    <link rel="stylesheet" href="carousel-base.css" />
+    <script src="deck-stage.js"></script>
+    <style>
+      /* type badges */
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 4px;
+        font-family: var(--mono);
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+      }
+      .badge-skill { background: #1e2535; color: var(--blue); }
+      .badge-agent { background: #1e2f20; color: var(--green); }
+      .badge-loop  { background: #2e2015; color: var(--amber); }
+      .badge-orch  { background: #2a1520; color: var(--red); }
+
+      /* agent card */
+      .agent-card {
+        background: var(--surf);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .agent-card .name { font-size: 36px; font-weight: 800; letter-spacing: -1px; color: var(--text); }
+      .agent-card .desc { font-size: 20px; color: var(--muted); line-height: 1.4; font-weight: 400; }
+
+      /* spotlight card */
+      .spotlight {
+        background: var(--surf);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 48px 52px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <deck-stage width="1080" height="1080">
+      <!-- ╔═══════════════════════════════════╗
+       ║  01 / 08  COVER                  ║
+       ╚═══════════════════════════════════╝ -->
+      <section class="cm" data-label="Cover">
+        <span class="cm-tr"></span><span class="cm-bl"></span>
+        <div class="grid-bg"></div>
+        <div class="slide-inner slide-inner--sb">
+          <div class="slide-num">01 / 08</div>
+
+          <div>
+            <div class="cmd-line">$ ls .squad/agents/</div>
+            <div
+              style="
+                font-size: 116px;
+                font-weight: 900;
+                line-height: 0.88;
+                letter-spacing: -6px;
+                color: var(--text);
+              "
+            >
+              Meet<br />the<br />Squad.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <hr class="rule" />
+            <div
+              style="
+                display: flex;
+                gap: 16px;
+                align-items: center;
+                flex-wrap: wrap;
+              "
+            >
+              <span class="badge badge-skill">5 skills</span>
+              <span class="badge badge-agent">5 agents</span>
+              <span class="badge badge-loop">1 loop</span>
+              <span class="badge badge-orch">1 orchestrator</span>
+            </div>
+            <div style="font-size: 28px; color: var(--muted); font-weight: 400">
+              12 roles. One pipeline. Zero overlap.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+       ║  02 / 08  FULL GRID              ║
+       ╚═══════════════════════════════════╝ -->
+      <section data-label="Full Grid">
+        <div class="grid-bg"></div>
+        <div class="slide-inner" style="padding: 64px 72px">
+          <div class="slide-header" style="margin-bottom: 44px">
+            <div class="slide-num">02 / 08</div>
+            <div class="tag">all 12</div>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(4, 1fr);
+              gap: 12px;
+              flex: 1;
+            "
+          >
+            <!-- Skills -->
+            <div class="agent-card" style="border-top: 2px solid var(--blue)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Scout</div>
+                <span class="badge badge-skill">skill</span>
+              </div>
+              <div class="desc">Project context snapshot</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--blue)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Seed</div>
+                <span class="badge badge-skill">skill</span>
+              </div>
+              <div class="desc">Project initialization</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--blue)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Forge</div>
+                <span class="badge badge-skill">skill</span>
+              </div>
+              <div class="desc">Interactive brainstorm</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--blue)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Chisel</div>
+                <span class="badge badge-skill">skill</span>
+              </div>
+              <div class="desc">YAML → Linear issues</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--blue)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Archy</div>
+                <span class="badge badge-skill">skill</span>
+              </div>
+              <div class="desc">Architecture & PRD</div>
+            </div>
+            <!-- Agents -->
+            <div class="agent-card" style="border-top: 2px solid var(--green)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Cody</div>
+                <span class="badge badge-agent">agent</span>
+              </div>
+              <div class="desc">Code implementation</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--green)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Reven</div>
+                <span class="badge badge-agent">agent</span>
+              </div>
+              <div class="desc">Code review</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--green)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Qugh</div>
+                <span class="badge badge-agent">agent</span>
+              </div>
+              <div class="desc">QA behavioral testing</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--green)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Lore</div>
+                <span class="badge badge-agent">agent</span>
+              </div>
+              <div class="desc">Second-brain memory</div>
+            </div>
+            <div class="agent-card" style="border-top: 2px solid var(--green)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Oak</div>
+                <span class="badge badge-agent">agent</span>
+              </div>
+              <div class="desc">Daily documentation</div>
+            </div>
+            <!-- Loop + Orch -->
+            <div class="agent-card" style="border-top: 2px solid var(--amber)">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Ralph</div>
+                <span class="badge badge-loop">loop</span>
+              </div>
+              <div class="desc">Retry orchestration</div>
+            </div>
+            <div
+              class="agent-card"
+              style="border-top: 2px solid var(--red); grid-column: span 1"
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: flex-start;
+                "
+              >
+                <div class="name">Sentry</div>
+                <span class="badge badge-orch">orch</span>
+              </div>
+              <div class="desc">Master orchestrator</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+       ║  03 / 08  THE SKILLS             ║
+       ╚═══════════════════════════════════╝ -->
+      <section data-label="The Skills">
+        <div
+          style="
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+            background: var(--blue);
+          "
+        ></div>
+        <div class="slide-inner slide-inner--l">
+          <div class="slide-header" style="margin-bottom: 52px">
+            <div class="slide-num">03 / 08</div>
+            <div class="tag">skills</div>
+          </div>
+
+          <div
+            style="
+              font-size: 64px;
+              font-weight: 800;
+              letter-spacing: -3px;
+              line-height: 1;
+              margin-bottom: 16px;
+            "
+          >
+            Skills are<br />deterministic.
+          </div>
+          <div
+            style="
+              font-size: 28px;
+              color: var(--muted);
+              margin-bottom: 52px;
+              font-weight: 400;
+            "
+          >
+            Fixed input → fixed output. No judgment required.
+          </div>
+
+          <div
+            style="display: flex; flex-direction: column; gap: 12px; flex: 1"
+          >
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 26px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Scout
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Reads project structure → compressed context snapshot. Cached.
+                Invalidated on structural changes only.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 26px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Seed
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                One-time init. Produces
+                <span style="color: var(--blue); font-family: var(--mono)"
+                  >.squad/architecture.md</span
+                >
+                and scout cache. Run once per project.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 26px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Forge
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Interactive session. Fills required slots (scope, criteria,
+                constraints, edge cases) → structured YAML with complexity
+                field.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 26px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Chisel
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Converts YAML or PRD → Linear issues. Single stable input
+                format. Always the same contract.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 26px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Archy
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                HIGH complexity only. Reads Forge YAML → full PRD for your
+                review. Uses Opus or Sonnet.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+       ║  04 / 08  THE AGENTS             ║
+       ╚═══════════════════════════════════╝ -->
+      <section data-label="The Agents">
+        <div
+          style="
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+            background: var(--green);
+          "
+        ></div>
+        <div class="slide-inner slide-inner--l">
+          <div class="slide-header" style="margin-bottom: 52px">
+            <div class="slide-num">04 / 08</div>
+            <div class="tag">agents</div>
+          </div>
+
+          <div
+            style="
+              font-size: 64px;
+              font-weight: 800;
+              letter-spacing: -3px;
+              line-height: 1;
+              margin-bottom: 16px;
+            "
+          >
+            Agents use<br />judgment.
+          </div>
+          <div
+            style="
+              font-size: 28px;
+              color: var(--muted);
+              margin-bottom: 52px;
+              font-weight: 400;
+            "
+          >
+            Context-aware. They reason, decide, and act.
+          </div>
+
+          <div
+            style="display: flex; flex-direction: column; gap: 12px; flex: 1"
+          >
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 22px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Cody
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Assigns the issue, creates branch, implements in TDD mode, opens
+                PR. Invoked by Ralph or directly.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 22px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Reven
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Reviews every PR. Runs in parallel with Qugh via Agent Teams.
+                Verdict: APPROVED or changes requested.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 22px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Qugh
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                QA behavioral testing. Catches what Reven misses. Parallelized
+                with Reven — no sequential latency.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 22px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Lore
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Second-brain memory. Persists session context, decisions, and
+                preferences across tools and projects.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                padding: 22px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 28px;
+                  font-weight: 800;
+                  color: var(--text);
+                  width: 100px;
+                  flex-shrink: 0;
+                "
+              >
+                Oak
+              </div>
+              <div
+                style="
+                  width: 1px;
+                  height: 32px;
+                  background: var(--border);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Daily documentation job. Reads full git log → updates docs in
+                one coherent pass. Triggered via
+                <span style="color: var(--blue); font-family: var(--mono)"
+                  >/oak</span
+                >.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+       ║  05 / 08  RALPH THE LOOP         ║
+       ╚═══════════════════════════════════╝ -->
+      <section class="cm" data-label="Ralph">
+        <span class="cm-tr"></span><span class="cm-bl"></span>
+        <div class="grid-bg"></div>
+        <div class="slide-inner slide-inner--sb">
+          <div class="slide-header">
+            <div class="slide-num">05 / 08</div>
+            <span
+              class="badge badge-loop"
+              style="font-size: 24px; padding: 8px 16px"
+              >loop</span
+            >
+          </div>
+
+          <div>
+            <div
+              style="
+                font-size: 96px;
+                font-weight: 900;
+                letter-spacing: -5px;
+                line-height: 0.9;
+                margin-bottom: 32px;
+              "
+            >
+              Ralph
+            </div>
+            <div
+              style="
+                font-size: 34px;
+                color: var(--amber);
+                font-weight: 600;
+                margin-bottom: 28px;
+              "
+            >
+              The retry orchestrator.
+            </div>
+            <div
+              style="
+                font-size: 28px;
+                color: var(--muted);
+                line-height: 1.5;
+                max-width: 780px;
+              "
+            >
+              Invokes Cody per issue in dependency order. Up to 3 retries per
+              issue. Escalates on persistent failure — never silently loops
+              forever.
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px">
+            <div
+              style="
+                flex: 1;
+                padding: 28px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 18px;
+                  font-family: var(--mono);
+                  color: var(--amber);
+                  margin-bottom: 12px;
+                "
+              >
+                TRIGGER
+              </div>
+              <div
+                style="font-size: 26px; font-weight: 700; color: var(--text)"
+              >
+                /ralph
+              </div>
+              <div
+                style="font-size: 22px; color: var(--muted); margin-top: 8px"
+              >
+                After issues are reviewed in Linear
+              </div>
+            </div>
+            <div
+              style="
+                flex: 1;
+                padding: 28px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 18px;
+                  font-family: var(--mono);
+                  color: var(--amber);
+                  margin-bottom: 12px;
+                "
+              >
+                RETRY LIMIT
+              </div>
+              <div
+                style="font-size: 26px; font-weight: 700; color: var(--text)"
+              >
+                Max 3
+              </div>
+              <div
+                style="font-size: 22px; color: var(--muted); margin-top: 8px"
+              >
+                Build fail, test fail, type error → retry
+              </div>
+            </div>
+            <div
+              style="
+                flex: 1;
+                padding: 28px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 18px;
+                  font-family: var(--mono);
+                  color: var(--amber);
+                  margin-bottom: 12px;
+                "
+              >
+                ESCALATE
+              </div>
+              <div
+                style="font-size: 26px; font-weight: 700; color: var(--text)"
+              >
+                → You
+              </div>
+              <div
+                style="font-size: 22px; color: var(--muted); margin-top: 8px"
+              >
+                Persistent failure surfaces to human review
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+       ║  06 / 08  SENTRY                 ║
+       ╚═══════════════════════════════════╝ -->
+      <section data-label="Sentry">
+        <div
+          style="
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--red), transparent);
+          "
+        ></div>
+        <div class="slide-inner slide-inner--sb">
+          <div class="slide-header">
+            <div class="slide-num">06 / 08</div>
+            <span
+              class="badge badge-orch"
+              style="font-size: 24px; padding: 8px 16px"
+              >orchestrator</span
+            >
+          </div>
+
+          <div>
+            <div
+              style="
+                font-size: 96px;
+                font-weight: 900;
+                letter-spacing: -5px;
+                line-height: 0.9;
+                margin-bottom: 32px;
+              "
+            >
+              Sentry
+            </div>
+            <div
+              style="
+                font-size: 34px;
+                color: var(--red);
+                font-weight: 600;
+                margin-bottom: 28px;
+              "
+            >
+              The master orchestrator.
+            </div>
+            <div
+              style="
+                font-size: 28px;
+                color: var(--muted);
+                line-height: 1.5;
+                max-width: 780px;
+              "
+            >
+              Reads complexity from Forge YAML. Routes to the correct flow.
+              Spawns Qugh and Reven in parallel. Reconciles feedback and
+              decides: merge or resume.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                padding: 22px 28px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  width: 10px;
+                  height: 10px;
+                  border-radius: 50%;
+                  background: var(--red);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Add Sentry
+                <span style="color: var(--text)"
+                  >only after Ralph is established</span
+                >
+                — it makes sense only when you need automated routing and
+                reconciliation.
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                padding: 22px 28px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  width: 10px;
+                  height: 10px;
+                  border-radius: 50%;
+                  background: var(--red);
+                  flex-shrink: 0;
+                "
+              ></div>
+              <div style="font-size: 24px; color: var(--muted)">
+                Without Sentry,
+                <span style="color: var(--text)"
+                  >you are the orchestrator.</span
+                >
+                That's the MVP default — and it works.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+       ║  07 / 08  WHEN TO ADD EACH       ║
+       ╚═══════════════════════════════════╝ -->
+      <section data-label="When to Add">
+        <div class="grid-bg"></div>
+        <div class="slide-inner">
+          <div class="slide-header" style="margin-bottom: 52px">
+            <div class="slide-num">07 / 08</div>
+            <div class="tag">timing</div>
+          </div>
+
+          <div
+            style="
+              font-size: 56px;
+              font-weight: 800;
+              letter-spacing: -2px;
+              line-height: 1;
+              margin-bottom: 48px;
+            "
+          >
+            Start small.<br />Add when the need<br />is obvious.
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 12px;
+              flex: 1;
+            "
+          >
+            <div
+              style="
+                padding: 28px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-left: 3px solid var(--green);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 24px;
+                  font-weight: 700;
+                  color: var(--text);
+                  margin-bottom: 10px;
+                "
+              >
+                MVP — start here
+              </div>
+              <div
+                style="font-size: 22px; color: var(--muted); line-height: 1.5"
+              >
+                Forge · Seed · Chisel · Cody · Reven · Ralph · Lore
+              </div>
+            </div>
+            <div
+              style="
+                padding: 28px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-left: 3px solid var(--amber);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 24px;
+                  font-weight: 700;
+                  color: var(--text);
+                  margin-bottom: 10px;
+                "
+              >
+                Add Qugh when
+              </div>
+              <div
+                style="font-size: 22px; color: var(--muted); line-height: 1.5"
+              >
+                Reven approves PRs that later have behavioral bugs. Or &gt;15
+                min/PR on manual testing.
+              </div>
+            </div>
+            <div
+              style="
+                padding: 28px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-left: 3px solid var(--amber);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 24px;
+                  font-weight: 700;
+                  color: var(--text);
+                  margin-bottom: 10px;
+                "
+              >
+                Add Oak when
+              </div>
+              <div
+                style="font-size: 22px; color: var(--muted); line-height: 1.5"
+              >
+                Docs drift from codebase. New contributors confused more than
+                once a month.
+              </div>
+            </div>
+            <div
+              style="
+                padding: 28px 32px;
+                background: var(--surf);
+                border: 1px solid var(--border);
+                border-left: 3px solid var(--red);
+                border-radius: 8px;
+              "
+            >
+              <div
+                style="
+                  font-size: 24px;
+                  font-weight: 700;
+                  color: var(--text);
+                  margin-bottom: 10px;
+                "
+              >
+                Add Sentry when
+              </div>
+              <div
+                style="font-size: 22px; color: var(--muted); line-height: 1.5"
+              >
+                You're making the same routing decision repeatedly. Ralph is
+                stable. Reconciliation is needed.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔═══════════════════════════════════╗
+       ║  08 / 08  CTA                    ║
+       ╚═══════════════════════════════════╝ -->
+      <section class="cm" data-label="CTA">
+        <span class="cm-tr"></span><span class="cm-bl"></span>
+        <div class="accent-r"></div>
+        <div class="grid-bg"></div>
+
+        <div class="slide-inner slide-inner--sb slide-inner--r">
+          <div class="slide-num">08 / 08</div>
+
+          <div>
+            <div
+              style="
+                font-size: 26px;
+                font-family: var(--mono);
+                color: var(--blue);
+                letter-spacing: 0.1em;
+                margin-bottom: 32px;
+              "
+            >
+              $ next --carousel
+            </div>
+            <div
+              style="
+                font-size: 88px;
+                font-weight: 900;
+                line-height: 0.92;
+                letter-spacing: -5px;
+                margin-bottom: 40px;
+              "
+            >
+              The Flow.<br />9 steps.
+            </div>
+            <div
+              style="
+                font-size: 32px;
+                color: var(--muted);
+                line-height: 1.45;
+                max-width: 680px;
+              "
+            >
+              Next: how all 12 agents connect into a single development pipeline
+              — from idea to merged PR.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 24px">
+            <hr class="rule" />
+            <div
+              style="
+                display: flex;
+                gap: 20px;
+                align-items: center;
+                flex-wrap: nowrap;
+              "
+            >
+              <div
+                style="
+                  padding: 16px 28px;
+                  border: 1px solid var(--amber);
+                  border-radius: 6px;
+                  font-size: 26px;
+                  color: var(--amber);
+                  font-family: var(--mono);
+                  white-space: nowrap;
+                "
+              >
+                Agent Squad
+              </div>
+              <div style="font-size: 26px; color: var(--muted); flex-shrink: 0">
+                ·
+              </div>
+              <div
+                style="
+                  font-size: 26px;
+                  color: var(--muted);
+                  white-space: nowrap;
+                "
+              >
+                Giorgio Galassi
+              </div>
+              <div style="font-size: 26px; color: var(--muted); flex-shrink: 0">
+                ·
+              </div>
+              <div
+                style="
+                  font-size: 26px;
+                  color: var(--muted);
+                  white-space: nowrap;
+                "
+              >
+                2026
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </deck-stage>
+  </body>
+</html>
